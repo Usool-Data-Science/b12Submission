@@ -8,7 +8,7 @@ SECRET = b"hello-there-from-b12"
 URL = "https://b12.io/apply/submission"
 
 payload = {
-    "action_run_link": "https://github.com/yourname/yourrepo/actions/runs/123456789",
+        "action_run_link": "https://github.com/Usool-Data-Science/b12Submission/actions/runs/21207657551",
     "email": "adeshinaibrahim10@gmail.com",
     "name": "Adeshina Ibrahim",
     "repository_link": "https://github.com/Usool-Data-Science",
